@@ -1,0 +1,25 @@
+defaults:
+  - default
+
+model:
+  name: "transformer"
+  hidden_dim: 256
+  num_layers: 4
+  num_heads: 4
+  dropout: 0.1
+  pooling: "cls"
+
+training:
+  epochs: 25
+  grad_clip: 1.0
+  label_smoothing: 0.0
+  augmentation:
+    temporal_jitter: true
+    random_crop: [224, 224]
+
+data:
+  clip_len: 32
+  frame_rate: 30
+  train_dir: "data/raw/videos"
+  val_dir: "data/raw/videos"
+  processed_dir: "data/processed/features"

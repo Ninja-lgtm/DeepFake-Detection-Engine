@@ -1,0 +1,22 @@
+defaults:
+  - default
+
+model:
+  name: "efficientnet_b0"
+  num_classes: 2
+  dropout: 0.3
+
+training:
+  epochs: 20
+  grad_clip: 1.0
+  label_smoothing: 0.0
+  augmentation:
+    horizontal_flip: true
+    color_jitter: true
+    random_resized_crop: [224, 224]
+
+data:
+  image_size: 224
+  train_dir: "data/raw/images"
+  val_dir: "data/raw/images"
+  processed_dir: "data/processed/frames"

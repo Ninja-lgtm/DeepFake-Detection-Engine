@@ -1,0 +1,3 @@
+model: lstm_temporal
+config: configs/video_temporal.yaml
+notes: "Temporal LSTM over frame embeddings."

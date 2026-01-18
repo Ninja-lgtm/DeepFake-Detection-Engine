@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Env
+venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# Project Data (Too large for GitHub)
+data/
+outputs/
+
+# Models (Optional: Comment out if you WANT to push models)
+# models/
+# But avoid pushing all checkpoints.
+models/epoch_*.pth
+!models/epoch_10.pth
+!models/epoch_20.pth
+
+# Temp
+tmp/
+*.log

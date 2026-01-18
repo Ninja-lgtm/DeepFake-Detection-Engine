@@ -1,0 +1,3 @@
+model: cnn_baseline
+config: configs/image_detection.yaml
+notes: "Baseline CNN without heavy augmentation."
