@@ -1,0 +1,327 @@
+{
+  "experiment_a_majority_baseline": {
+    "description": "Predicts prior majority class (0.0)",
+    "test_metrics": {
+      "threshold": 0.5,
+      "confusion_matrix": {
+        "TN": 50,
+        "FP": 0,
+        "FN": 50,
+        "TP": 0
+      },
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1_score": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.5
+    }
+  },
+  "experiment_b_resnet18_spatial": {
+    "description": "Frame-Level ResNet-18 feature extractor + MLP Head (Early Stopping on Val Loss)",
+    "best_validation_epoch": 10,
+    "training_duration_seconds": 1.3273012999998173,
+    "validation_optimal_threshold": 0.40000000000000013,
+    "test_frame_level_metrics": {
+      "threshold": 0.40000000000000013,
+      "confusion_matrix": {
+        "TN": 280,
+        "FP": 220,
+        "FN": 109,
+        "TP": 391
+      },
+      "accuracy": 0.671,
+      "balanced_accuracy": 0.671,
+      "precision": 0.6399345335515548,
+      "recall": 0.782,
+      "specificity": 0.56,
+      "f1_score": 0.7038703870387039,
+      "roc_auc": 0.738316,
+      "pr_auc": 0.7275608802070839
+    },
+    "test_video_level_mean_aggregation": {
+      "threshold": 0.40000000000000013,
+      "confusion_matrix": {
+        "TN": 29,
+        "FP": 21,
+        "FN": 9,
+        "TP": 41
+      },
+      "accuracy": 0.7,
+      "balanced_accuracy": 0.7,
+      "precision": 0.6612903225806451,
+      "recall": 0.82,
+      "specificity": 0.58,
+      "f1_score": 0.7321428571428571,
+      "roc_auc": 0.7696,
+      "pr_auc": 0.7517389008312535
+    },
+    "test_video_level_max_aggregation": {
+      "threshold": 0.5,
+      "confusion_matrix": {
+        "TN": 16,
+        "FP": 34,
+        "FN": 4,
+        "TP": 46
+      },
+      "accuracy": 0.62,
+      "balanced_accuracy": 0.62,
+      "precision": 0.575,
+      "recall": 0.92,
+      "specificity": 0.32,
+      "f1_score": 0.7076923076923077,
+      "roc_auc": 0.7528,
+      "pr_auc": 0.743891564389987
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6769597463607788,
+        "val_loss": 0.6473215222358704
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.612604543209076,
+        "val_loss": 0.6443439722061157
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.5820996680259705,
+        "val_loss": 0.6126880049705505
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.5537886333465576,
+        "val_loss": 0.6420496702194214
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.534417278766632,
+        "val_loss": 0.6324900984764099
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.5171255640983582,
+        "val_loss": 0.6084615588188171
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.5036820755004883,
+        "val_loss": 0.5945518016815186
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.4870814471244812,
+        "val_loss": 0.598142147064209
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.47484043979644774,
+        "val_loss": 0.6045372486114502
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.47218659734725954,
+        "val_loss": 0.592403769493103
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.4624097468852997,
+        "val_loss": 0.5991430878639221
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.4540512089729309,
+        "val_loss": 0.5996128916740417
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.44926873564720154,
+        "val_loss": 0.596238374710083
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.4482788579463959,
+        "val_loss": 0.5959120392799377
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.444258455991745,
+        "val_loss": 0.5958496928215027
+      }
+    ]
+  },
+  "experiment_c_resnet18_lstm": {
+    "description": "Sequence-Aware ResNet-18 + LSTM (Trained on 10-frame sequences with Early Stopping)",
+    "best_validation_epoch": 6,
+    "training_duration_seconds": 2.5583872999995947,
+    "validation_optimal_threshold": 0.3500000000000001,
+    "test_frame_level_metrics": {
+      "threshold": 0.3500000000000001,
+      "confusion_matrix": {
+        "TN": 154,
+        "FP": 346,
+        "FN": 76,
+        "TP": 424
+      },
+      "accuracy": 0.578,
+      "balanced_accuracy": 0.578,
+      "precision": 0.5506493506493506,
+      "recall": 0.848,
+      "specificity": 0.308,
+      "f1_score": 0.6677165354330709,
+      "roc_auc": 0.6987639999999999,
+      "pr_auc": 0.7214576068215508
+    },
+    "test_video_level_metrics": {
+      "threshold": 0.3500000000000001,
+      "confusion_matrix": {
+        "TN": 15,
+        "FP": 35,
+        "FN": 7,
+        "TP": 43
+      },
+      "accuracy": 0.58,
+      "balanced_accuracy": 0.58,
+      "precision": 0.5512820512820513,
+      "recall": 0.86,
+      "specificity": 0.3,
+      "f1_score": 0.671875,
+      "roc_auc": 0.7104000000000001,
+      "pr_auc": 0.7547852492610846
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.697826795578003,
+        "val_loss": 0.690541684627533
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.6831028151512146,
+        "val_loss": 0.6834409832954407
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.667339198589325,
+        "val_loss": 0.6640039086341858
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.6544444012641907,
+        "val_loss": 0.6489751935005188
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.6063813447952271,
+        "val_loss": 0.6215626001358032
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.5724561548233033,
+        "val_loss": 0.6053565740585327
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.5358042812347412,
+        "val_loss": 0.607852578163147
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.5029927706718444,
+        "val_loss": 0.6119039058685303
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.4684744358062744,
+        "val_loss": 0.6118099093437195
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.4451418077945709,
+        "val_loss": 0.610375165939331
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.442495242357254,
+        "val_loss": 0.6379162073135376
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.4326254653930664,
+        "val_loss": 0.6141453385353088
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.4061031377315521,
+        "val_loss": 0.6248313784599304
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.39422537088394166,
+        "val_loss": 0.6087208390235901
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.3836832571029663,
+        "val_loss": 0.6076496839523315
+      }
+    ]
+  },
+  "legacy_deployed_model_epoch20": {
+    "description": "Original uncorrected epoch_20.pth evaluated on the leak-free held-out test split",
+    "test_frame_level_metrics": {
+      "threshold": 0.5,
+      "confusion_matrix": {
+        "TN": 411,
+        "FP": 89,
+        "FN": 248,
+        "TP": 252
+      },
+      "accuracy": 0.663,
+      "balanced_accuracy": 0.663,
+      "precision": 0.7390029325513197,
+      "recall": 0.504,
+      "specificity": 0.822,
+      "f1_score": 0.5992865636147443,
+      "roc_auc": 0.7699959999999999,
+      "pr_auc": 0.7849130973673721
+    },
+    "test_video_level_max_aggregation": {
+      "threshold": 0.5,
+      "confusion_matrix": {
+        "TN": 32,
+        "FP": 18,
+        "FN": 14,
+        "TP": 36
+      },
+      "accuracy": 0.68,
+      "balanced_accuracy": 0.6799999999999999,
+      "precision": 0.6666666666666666,
+      "recall": 0.72,
+      "specificity": 0.64,
+      "f1_score": 0.6923076923076923,
+      "roc_auc": 0.7664000000000001,
+      "pr_auc": 0.7961625867950497
+    },
+    "test_video_level_mean_aggregation": {
+      "threshold": 0.5,
+      "confusion_matrix": {
+        "TN": 40,
+        "FP": 10,
+        "FN": 24,
+        "TP": 26
+      },
+      "accuracy": 0.66,
+      "balanced_accuracy": 0.66,
+      "precision": 0.7222222222222222,
+      "recall": 0.52,
+      "specificity": 0.8,
+      "f1_score": 0.6046511627906976,
+      "roc_auc": 0.7708,
+      "pr_auc": 0.7893414810476838
+    }
+  }
+}

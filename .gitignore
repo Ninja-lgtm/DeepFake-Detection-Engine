@@ -35,6 +35,7 @@ venv/
 # Project Data (Too large for GitHub)
 data/
 outputs/
+!outputs/*.json
 
 # Models (Optional: Comment out if you WANT to push models)
 # models/
