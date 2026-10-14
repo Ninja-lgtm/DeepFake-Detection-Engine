@@ -1,0 +1,42 @@
+{
+  "total_records": 20099,
+  "num_components": 501,
+  "splits": {
+    "train": {
+      "total_samples": 14059,
+      "images": {
+        "real": 7000,
+        "fake": 6994
+      },
+      "videos": {
+        "real": 34,
+        "fake": 31
+      },
+      "unique_identities": 700
+    },
+    "val": {
+      "total_samples": 2974,
+      "images": {
+        "real": 1480,
+        "fake": 1480
+      },
+      "videos": {
+        "real": 8,
+        "fake": 6
+      },
+      "unique_identities": 148
+    },
+    "test": {
+      "total_samples": 3061,
+      "images": {
+        "real": 1520,
+        "fake": 1520
+      },
+      "videos": {
+        "real": 8,
+        "fake": 13
+      },
+      "unique_identities": 152
+    }
+  }
+}

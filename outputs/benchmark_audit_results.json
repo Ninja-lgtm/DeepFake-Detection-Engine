@@ -1,0 +1,698 @@
+{
+  "dataset_inventory": {
+    "num_real_videos": 50,
+    "num_fake_videos": 50,
+    "total_videos": 100,
+    "num_real_images": 10000,
+    "num_fake_images": 9999,
+    "total_images": 19999
+  },
+  "efficiency": {
+    "hardware": "CPU (Intel/AMD x86_64, PyTorch 2.9.1+cpu)",
+    "avg_mtcnn_ms_per_frame": 15.783899999951243,
+    "avg_model_inference_ms_per_frame": 11.404210000910098,
+    "total_ms_per_frame": 27.188110000861343,
+    "model_throughput_fps": 87.51739407968381,
+    "peak_memory_traced_mb": 0.005318641662597656
+  },
+  "model_evaluations": {
+    "epoch_20_deployed": {
+      "overall_threshold_0.5": {
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "TN": 458,
+          "FP": 42,
+          "FN": 275,
+          "TP": 225
+        },
+        "accuracy": 0.683,
+        "balanced_accuracy": 0.683,
+        "precision": 0.8426966292134831,
+        "recall": 0.45,
+        "specificity": 0.916,
+        "f1_score": 0.5867014341590613,
+        "roc_auc": 0.85022,
+        "pr_auc": 0.8243679915163806
+      },
+      "seen_videos_subset": {
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "TN": 242,
+          "FP": 8,
+          "FN": 146,
+          "TP": 104
+        },
+        "accuracy": 0.692,
+        "balanced_accuracy": 0.692,
+        "precision": 0.9285714285714286,
+        "recall": 0.416,
+        "specificity": 0.968,
+        "f1_score": 0.574585635359116,
+        "roc_auc": 0.8972800000000001,
+        "pr_auc": 0.8835500724705174
+      },
+      "unseen_videos_subset": {
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "TN": 216,
+          "FP": 34,
+          "FN": 129,
+          "TP": 121
+        },
+        "accuracy": 0.674,
+        "balanced_accuracy": 0.6739999999999999,
+        "precision": 0.7806451612903226,
+        "recall": 0.484,
+        "specificity": 0.864,
+        "f1_score": 0.5975308641975309,
+        "roc_auc": 0.809456,
+        "pr_auc": 0.7780272371781283
+      },
+      "threshold_sweep": [
+        {
+          "threshold": 0.1,
+          "confusion_matrix": {
+            "TN": 278,
+            "FP": 222,
+            "FN": 20,
+            "TP": 480
+          },
+          "accuracy": 0.758,
+          "balanced_accuracy": 0.758,
+          "precision": 0.6837606837606838,
+          "recall": 0.96,
+          "specificity": 0.556,
+          "f1_score": 0.7986688851913477,
+          "roc_auc": 0.85022,
+          "pr_auc": 0.8243679915163806
+        },
+        {
+          "threshold": 0.2,
+          "confusion_matrix": {
+            "TN": 435,
+            "FP": 65,
+            "FN": 227,
+            "TP": 273
+          },
+          "accuracy": 0.708,
+          "balanced_accuracy": 0.708,
+          "precision": 0.8076923076923077,
+          "recall": 0.546,
+          "specificity": 0.87,
+          "f1_score": 0.6515513126491647,
+          "roc_auc": 0.85022,
+          "pr_auc": 0.8243679915163806
+        },
+        {
+          "threshold": 0.3,
+          "confusion_matrix": {
+            "TN": 449,
+            "FP": 51,
+            "FN": 252,
+            "TP": 248
+          },
+          "accuracy": 0.697,
+          "balanced_accuracy": 0.6970000000000001,
+          "precision": 0.8294314381270903,
+          "recall": 0.496,
+          "specificity": 0.898,
+          "f1_score": 0.6207759699624531,
+          "roc_auc": 0.85022,
+          "pr_auc": 0.8243679915163806
+        },
+        {
+          "threshold": 0.4,
+          "confusion_matrix": {
+            "TN": 453,
+            "FP": 47,
+            "FN": 266,
+            "TP": 234
+          },
+          "accuracy": 0.687,
+          "balanced_accuracy": 0.687,
+          "precision": 0.8327402135231317,
+          "recall": 0.468,
+          "specificity": 0.906,
+          "f1_score": 0.5992317541613317,
+          "roc_auc": 0.85022,
+          "pr_auc": 0.8243679915163806
+        },
+        {
+          "threshold": 0.5,
+          "confusion_matrix": {
+            "TN": 458,
+            "FP": 42,
+            "FN": 275,
+            "TP": 225
+          },
+          "accuracy": 0.683,
+          "balanced_accuracy": 0.683,
+          "precision": 0.8426966292134831,
+          "recall": 0.45,
+          "specificity": 0.916,
+          "f1_score": 0.5867014341590613,
+          "roc_auc": 0.85022,
+          "pr_auc": 0.8243679915163806
+        },
+        {
+          "threshold": 0.6,
+          "confusion_matrix": {
+            "TN": 463,
+            "FP": 37,
+            "FN": 286,
+            "TP": 214
+          },
+          "accuracy": 0.677,
+          "balanced_accuracy": 0.677,
+          "precision": 0.852589641434263,
+          "recall": 0.428,
+          "specificity": 0.926,
+          "f1_score": 0.5699067909454061,
+          "roc_auc": 0.85022,
+          "pr_auc": 0.8243679915163806
+        },
+        {
+          "threshold": 0.7,
+          "confusion_matrix": {
+            "TN": 467,
+            "FP": 33,
+            "FN": 296,
+            "TP": 204
+          },
+          "accuracy": 0.671,
+          "balanced_accuracy": 0.671,
+          "precision": 0.8607594936708861,
+          "recall": 0.408,
+          "specificity": 0.934,
+          "f1_score": 0.55359565807327,
+          "roc_auc": 0.85022,
+          "pr_auc": 0.8243679915163806
+        },
+        {
+          "threshold": 0.8,
+          "confusion_matrix": {
+            "TN": 474,
+            "FP": 26,
+            "FN": 310,
+            "TP": 190
+          },
+          "accuracy": 0.664,
+          "balanced_accuracy": 0.6639999999999999,
+          "precision": 0.8796296296296297,
+          "recall": 0.38,
+          "specificity": 0.948,
+          "f1_score": 0.5307262569832403,
+          "roc_auc": 0.85022,
+          "pr_auc": 0.8243679915163806
+        },
+        {
+          "threshold": 0.9,
+          "confusion_matrix": {
+            "TN": 481,
+            "FP": 19,
+            "FN": 342,
+            "TP": 158
+          },
+          "accuracy": 0.639,
+          "balanced_accuracy": 0.639,
+          "precision": 0.8926553672316384,
+          "recall": 0.316,
+          "specificity": 0.962,
+          "f1_score": 0.4667651403249631,
+          "roc_auc": 0.85022,
+          "pr_auc": 0.8243679915163806
+        }
+      ]
+    },
+    "epoch_10_peak": {
+      "overall_threshold_0.5": {
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "TN": 497,
+          "FP": 3,
+          "FN": 0,
+          "TP": 500
+        },
+        "accuracy": 0.997,
+        "balanced_accuracy": 0.997,
+        "precision": 0.9940357852882704,
+        "recall": 1.0,
+        "specificity": 0.994,
+        "f1_score": 0.9970089730807578,
+        "roc_auc": 0.999968,
+        "pr_auc": 0.9999680318085097
+      },
+      "seen_videos_subset": {
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "TN": 248,
+          "FP": 2,
+          "FN": 0,
+          "TP": 250
+        },
+        "accuracy": 0.996,
+        "balanced_accuracy": 0.996,
+        "precision": 0.9920634920634921,
+        "recall": 1.0,
+        "specificity": 0.992,
+        "f1_score": 0.9960159362549801,
+        "roc_auc": 0.999952,
+        "pr_auc": 0.9999519994879918
+      },
+      "unseen_videos_subset": {
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "TN": 249,
+          "FP": 1,
+          "FN": 0,
+          "TP": 250
+        },
+        "accuracy": 0.998,
+        "balanced_accuracy": 0.998,
+        "precision": 0.9960159362549801,
+        "recall": 1.0,
+        "specificity": 0.996,
+        "f1_score": 0.998003992015968,
+        "roc_auc": 0.999984,
+        "pr_auc": 0.9999840637450197
+      },
+      "threshold_sweep": [
+        {
+          "threshold": 0.1,
+          "confusion_matrix": {
+            "TN": 487,
+            "FP": 13,
+            "FN": 0,
+            "TP": 500
+          },
+          "accuracy": 0.987,
+          "balanced_accuracy": 0.987,
+          "precision": 0.9746588693957114,
+          "recall": 1.0,
+          "specificity": 0.974,
+          "f1_score": 0.9871668311944719,
+          "roc_auc": 0.999968,
+          "pr_auc": 0.9999680318085097
+        },
+        {
+          "threshold": 0.2,
+          "confusion_matrix": {
+            "TN": 489,
+            "FP": 11,
+            "FN": 0,
+            "TP": 500
+          },
+          "accuracy": 0.989,
+          "balanced_accuracy": 0.989,
+          "precision": 0.9784735812133072,
+          "recall": 1.0,
+          "specificity": 0.978,
+          "f1_score": 0.9891196834817013,
+          "roc_auc": 0.999968,
+          "pr_auc": 0.9999680318085097
+        },
+        {
+          "threshold": 0.3,
+          "confusion_matrix": {
+            "TN": 491,
+            "FP": 9,
+            "FN": 0,
+            "TP": 500
+          },
+          "accuracy": 0.991,
+          "balanced_accuracy": 0.991,
+          "precision": 0.9823182711198428,
+          "recall": 1.0,
+          "specificity": 0.982,
+          "f1_score": 0.9910802775024777,
+          "roc_auc": 0.999968,
+          "pr_auc": 0.9999680318085097
+        },
+        {
+          "threshold": 0.4,
+          "confusion_matrix": {
+            "TN": 495,
+            "FP": 5,
+            "FN": 0,
+            "TP": 500
+          },
+          "accuracy": 0.995,
+          "balanced_accuracy": 0.995,
+          "precision": 0.9900990099009901,
+          "recall": 1.0,
+          "specificity": 0.99,
+          "f1_score": 0.9950248756218906,
+          "roc_auc": 0.999968,
+          "pr_auc": 0.9999680318085097
+        },
+        {
+          "threshold": 0.5,
+          "confusion_matrix": {
+            "TN": 497,
+            "FP": 3,
+            "FN": 0,
+            "TP": 500
+          },
+          "accuracy": 0.997,
+          "balanced_accuracy": 0.997,
+          "precision": 0.9940357852882704,
+          "recall": 1.0,
+          "specificity": 0.994,
+          "f1_score": 0.9970089730807578,
+          "roc_auc": 0.999968,
+          "pr_auc": 0.9999680318085097
+        },
+        {
+          "threshold": 0.6,
+          "confusion_matrix": {
+            "TN": 497,
+            "FP": 3,
+            "FN": 0,
+            "TP": 500
+          },
+          "accuracy": 0.997,
+          "balanced_accuracy": 0.997,
+          "precision": 0.9940357852882704,
+          "recall": 1.0,
+          "specificity": 0.994,
+          "f1_score": 0.9970089730807578,
+          "roc_auc": 0.999968,
+          "pr_auc": 0.9999680318085097
+        },
+        {
+          "threshold": 0.7,
+          "confusion_matrix": {
+            "TN": 497,
+            "FP": 3,
+            "FN": 0,
+            "TP": 500
+          },
+          "accuracy": 0.997,
+          "balanced_accuracy": 0.997,
+          "precision": 0.9940357852882704,
+          "recall": 1.0,
+          "specificity": 0.994,
+          "f1_score": 0.9970089730807578,
+          "roc_auc": 0.999968,
+          "pr_auc": 0.9999680318085097
+        },
+        {
+          "threshold": 0.8,
+          "confusion_matrix": {
+            "TN": 498,
+            "FP": 2,
+            "FN": 0,
+            "TP": 500
+          },
+          "accuracy": 0.998,
+          "balanced_accuracy": 0.998,
+          "precision": 0.9960159362549801,
+          "recall": 1.0,
+          "specificity": 0.996,
+          "f1_score": 0.998003992015968,
+          "roc_auc": 0.999968,
+          "pr_auc": 0.9999680318085097
+        },
+        {
+          "threshold": 0.9,
+          "confusion_matrix": {
+            "TN": 498,
+            "FP": 2,
+            "FN": 1,
+            "TP": 499
+          },
+          "accuracy": 0.997,
+          "balanced_accuracy": 0.997,
+          "precision": 0.9960079840319361,
+          "recall": 0.998,
+          "specificity": 0.996,
+          "f1_score": 0.997002997002997,
+          "roc_auc": 0.999968,
+          "pr_auc": 0.9999680318085097
+        }
+      ]
+    },
+    "majority_baseline": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "f1_score": 0.0,
+      "roc_auc": 0.5
+    }
+  },
+  "video_evaluation": {
+    "accuracy": 0.8,
+    "f1": 0.8333333333333334,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        6,
+        4
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "avg_video_latency_s": 4.868104015001881,
+    "items": [
+      {
+        "video": "004.mp4",
+        "ground_truth": "real",
+        "gt_label": 0.0,
+        "pred_fake": false,
+        "confidence": 0.08320531249046326,
+        "num_segments": 0,
+        "latency_s": 5.343827599994256
+      },
+      {
+        "video": "052.mp4",
+        "ground_truth": "real",
+        "gt_label": 0.0,
+        "pred_fake": true,
+        "confidence": 0.898461103439331,
+        "num_segments": 2,
+        "latency_s": 6.190452800001367
+      },
+      {
+        "video": "074.mp4",
+        "ground_truth": "real",
+        "gt_label": 0.0,
+        "pred_fake": true,
+        "confidence": 0.9853679537773132,
+        "num_segments": 1,
+        "latency_s": 7.150166200008243
+      },
+      {
+        "video": "107.mp4",
+        "ground_truth": "real",
+        "gt_label": 0.0,
+        "pred_fake": true,
+        "confidence": 0.9241729378700256,
+        "num_segments": 6,
+        "latency_s": 3.9232253000081982
+      },
+      {
+        "video": "114.mp4",
+        "ground_truth": "real",
+        "gt_label": 0.0,
+        "pred_fake": true,
+        "confidence": 0.9899214506149292,
+        "num_segments": 23,
+        "latency_s": 8.73640089998662
+      },
+      {
+        "video": "115.mp4",
+        "ground_truth": "real",
+        "gt_label": 0.0,
+        "pred_fake": false,
+        "confidence": 0.10547095537185669,
+        "num_segments": 0,
+        "latency_s": 3.560962700008531
+      },
+      {
+        "video": "186.mp4",
+        "ground_truth": "real",
+        "gt_label": 0.0,
+        "pred_fake": false,
+        "confidence": 0.16332437098026276,
+        "num_segments": 0,
+        "latency_s": 6.726275199995143
+      },
+      {
+        "video": "195.mp4",
+        "ground_truth": "real",
+        "gt_label": 0.0,
+        "pred_fake": false,
+        "confidence": 0.19895555078983307,
+        "num_segments": 0,
+        "latency_s": 3.9715123000059975
+      },
+      {
+        "video": "196.mp4",
+        "ground_truth": "real",
+        "gt_label": 0.0,
+        "pred_fake": false,
+        "confidence": 0.10966279357671738,
+        "num_segments": 0,
+        "latency_s": 2.8452606000064407
+      },
+      {
+        "video": "238.mp4",
+        "ground_truth": "real",
+        "gt_label": 0.0,
+        "pred_fake": false,
+        "confidence": 0.08140431344509125,
+        "num_segments": 0,
+        "latency_s": 4.181307899998501
+      },
+      {
+        "video": "017_803.mp4",
+        "ground_truth": "fake",
+        "gt_label": 1.0,
+        "pred_fake": true,
+        "confidence": 0.9901368618011475,
+        "num_segments": 1,
+        "latency_s": 4.588320000009844
+      },
+      {
+        "video": "018_019.mp4",
+        "ground_truth": "fake",
+        "gt_label": 1.0,
+        "pred_fake": true,
+        "confidence": 0.9900526404380798,
+        "num_segments": 1,
+        "latency_s": 2.0200254999945173
+      },
+      {
+        "video": "020_344.mp4",
+        "ground_truth": "fake",
+        "gt_label": 1.0,
+        "pred_fake": true,
+        "confidence": 0.9900078773498535,
+        "num_segments": 1,
+        "latency_s": 5.095822400006
+      },
+      {
+        "video": "048_029.mp4",
+        "ground_truth": "fake",
+        "gt_label": 1.0,
+        "pred_fake": true,
+        "confidence": 0.9901220202445984,
+        "num_segments": 1,
+        "latency_s": 4.300306400007685
+      },
+      {
+        "video": "081_087.mp4",
+        "ground_truth": "fake",
+        "gt_label": 1.0,
+        "pred_fake": true,
+        "confidence": 0.9900913238525391,
+        "num_segments": 1,
+        "latency_s": 7.959882300012396
+      },
+      {
+        "video": "143_140.mp4",
+        "ground_truth": "fake",
+        "gt_label": 1.0,
+        "pred_fake": true,
+        "confidence": 0.990132212638855,
+        "num_segments": 1,
+        "latency_s": 2.53079340000113
+      },
+      {
+        "video": "159_175.mp4",
+        "ground_truth": "fake",
+        "gt_label": 1.0,
+        "pred_fake": true,
+        "confidence": 0.9900820851325989,
+        "num_segments": 2,
+        "latency_s": 2.136899799996172
+      },
+      {
+        "video": "168_222.mp4",
+        "ground_truth": "fake",
+        "gt_label": 1.0,
+        "pred_fake": true,
+        "confidence": 0.9901126027107239,
+        "num_segments": 1,
+        "latency_s": 7.0080395999975735
+      },
+      {
+        "video": "197_224.mp4",
+        "ground_truth": "fake",
+        "gt_label": 1.0,
+        "pred_fake": true,
+        "confidence": 0.990026593208313,
+        "num_segments": 24,
+        "latency_s": 5.424080099997809
+      },
+      {
+        "video": "199_181.mp4",
+        "ground_truth": "fake",
+        "gt_label": 1.0,
+        "pred_fake": true,
+        "confidence": 0.9900878071784973,
+        "num_segments": 1,
+        "latency_s": 3.6685193000012077
+      }
+    ]
+  },
+  "error_analysis": {
+    "epoch_20_fp_count": 42,
+    "epoch_20_fn_count": 275,
+    "top_5_false_positives_epoch_20": [
+      {
+        "path": "508_frame180.jpg",
+        "prob": 0.9743624925613403,
+        "subset": "unseen"
+      },
+      {
+        "path": "487_frame95.jpg",
+        "prob": 0.9737722873687744,
+        "subset": "seen"
+      },
+      {
+        "path": "349_frame47.jpg",
+        "prob": 0.9722900986671448,
+        "subset": "unseen"
+      },
+      {
+        "path": "440_frame167.jpg",
+        "prob": 0.9720792174339294,
+        "subset": "unseen"
+      },
+      {
+        "path": "482_frame70.jpg",
+        "prob": 0.970029890537262,
+        "subset": "unseen"
+      }
+    ],
+    "top_5_false_negatives_epoch_20": [
+      {
+        "path": "127_129_frame86.jpg",
+        "prob": 0.0810629278421402,
+        "subset": "unseen"
+      },
+      {
+        "path": "825_074_frame382.jpg",
+        "prob": 0.08341998606920242,
+        "subset": "seen"
+      },
+      {
+        "path": "326_501_frame0.jpg",
+        "prob": 0.08459410071372986,
+        "subset": "unseen"
+      },
+      {
+        "path": "155_576_frame580.jpg",
+        "prob": 0.08559773117303848,
+        "subset": "unseen"
+      },
+      {
+        "path": "599_585_frame39.jpg",
+        "prob": 0.0862976610660553,
+        "subset": "unseen"
+      }
+    ]
+  }
+}

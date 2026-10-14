@@ -33,8 +33,11 @@ venv/
 .idea/
 
 # Project Data (Too large for GitHub)
-data/
-outputs/
+data/train/
+data/processed/
+!data/splits/
+!data/manifest_all_samples.csv
+!outputs/*.json
 
 # Models (Optional: Comment out if you WANT to push models)
 # models/

@@ -24,7 +24,7 @@ class InferencePipeline:
 
         self.model.eval()
 
-    def process_video(self, video_path, threshold=0.5):
+    def process_video(self, video_path, threshold=0.5, aggregation='mean'):
         """
         Full pipeline: Video -> Frames -> Faces -> Model -> Timestamps
         """
@@ -107,15 +107,31 @@ class InferencePipeline:
                         "confidence": seg_conf
              })
 
-        # Overall decision
-        max_conf = float(np.max(probs)) if len(probs) > 0 else 0.0
-        # If any segment is found OR max confidence is high enough
-        video_is_fake = bool(max_conf > threshold)
+        # Overall decision using configurable aggregation rule
+        if aggregation == 'mean':
+            video_conf = float(np.mean(probs)) if len(probs) > 0 else 0.0
+        elif aggregation == 'top_k':
+            k = max(1, int(0.20 * len(probs)))
+            video_conf = float(np.mean(np.sort(probs)[-k:])) if len(probs) > 0 else 0.0
+        elif aggregation == 'trimmed_mean':
+            if len(probs) >= 10:
+                p_sorted = np.sort(probs)
+                trim = max(1, int(0.05 * len(probs)))
+                video_conf = float(np.mean(p_sorted[trim:len(probs)-trim]))
+            else:
+                video_conf = float(np.mean(probs)) if len(probs) > 0 else 0.0
+        else: # 'max'
+            video_conf = float(np.max(probs)) if len(probs) > 0 else 0.0
+
+        video_is_fake = bool(video_conf > threshold)
         
         result = {
             "input_type": "video",
             "video_is_fake": video_is_fake,
-            "overall_confidence": max_conf,
+            "overall_confidence": video_conf,
+            "max_confidence": float(np.max(probs)) if len(probs) > 0 else 0.0,
+            "mean_confidence": float(np.mean(probs)) if len(probs) > 0 else 0.0,
+            "aggregation_method": aggregation,
             "manipulated_segments": manipulated_segments
         }
         
